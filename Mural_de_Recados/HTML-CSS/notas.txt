@@ -1,0 +1,6 @@
+O que é um site?
+
+- Um super computador, um servidor que roda um conjunto de arquivos(site)
+- HTML é a estrutura do site, as paredes da casa
+- O css é a decoração da casa, a estilização
+- VS code, como bloco de notas que faz código

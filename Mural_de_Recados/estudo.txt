@@ -1,0 +1,6 @@
+O que é o JavaScript?
+
+- Uma linguagem, que não tem nada haver com o Java!
+- Foi feito para realizar interações em páginas html/css
+- Ele dá vida ao site
+- Roda na WEB
